@@ -1,0 +1,36 @@
+# 视频处理核心库
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+ffmpeg-python==0.2.0
+moviepy==1.0.3
+
+# GPU加速支持
+cupy-cuda12x>=12.0.0  # 根据CUDA版本选择
+numba>=0.58.0
+
+# 图像处理和数值计算
+numpy>=1.24.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+
+# 异步处理
+aiofiles>=23.0.0
+asyncio-throttle>=1.0.2
+
+# 配置和工具
+pyyaml>=6.0
+tqdm>=4.65.0
+psutil>=5.9.0
+
+# GUI支持（可选）
+tkinter-dev>=1.0.0
+customtkinter>=5.2.0
+
+# 音频处理
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# 系统工具
+pathlib2>=2.3.7
+argparse>=1.4.0
+logging>=0.4.9.6
